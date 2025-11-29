@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Banking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Mini Banking System</h1>
+
+    <div class="section">
+        <h3>Create Account</h3>
+        <input type="text" id="nameInput" placeholder="Enter Name">
+        <button id="createAccountBtn">Create</button>
+    </div>
+
+    <hr>
+
+    <div class="section">
+        <h3>Deposit / Withdraw</h3>
+        <select id="accountSelect"></select>
+        <input type="number" id="amountInput" placeholder="Amount">
+        <button id="depositBtn">Deposit</button>
+        <button id="withdrawBtn">Withdraw</button>
+    </div>
+
+    <hr>
+
+    <div class="section">
+        <h3>Account Balance</h3>
+        <p id="balanceText">Balance: ₹0</p>
+    </div>
+
+    <hr>
+
+    <div class="section">
+        <h3>Transaction History</h3>
+        <ul id="transactionList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
